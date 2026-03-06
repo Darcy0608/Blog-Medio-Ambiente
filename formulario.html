@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog del Medio Ambiente - Registro</title>
+    <link rel="stylesheet" href="Style/estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Blog del Medio Ambiente</h1>
+        <p>Consejos e información para cuidar nuestro planeta</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="problemas.html">Problemas Ambientales</a></li>
+                <li><a href="reciclaje.html">Reciclaje</a></li>
+                <li><a href="energias.html">Energías Renovables</a></li>
+                <li><a href="cuidar.html">Cuidar el Planeta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section>
+            <h2>Iniciar Sesión</h2>
+            <form>
+                <label>Correo electrónico:</label><br>
+                <input type="email" name="correo" required><br><br>
+
+                <label>Contraseña:</label><br>
+                <input type="password" name="password" required><br><br>
+
+                <input type="submit" value="Ingresar"><br>
+            </form>
+        </section>
+
+        
+        <section>
+            <h2>Formulario de Registro</h2>
+            <form>
+                <h3>Datos Personales</h3>
+
+                <label>Nombre completo:</label><br>
+                <input type="text" name="Nombre" required><br><br>
+
+                <label>Tipo de identificación:</label><br>
+                <select name="tipo_id">
+                    <option>Cédula</option>
+                    <option>Pasaporte</option>
+                    <option>Tarjeta de identidad</option>
+                    <option value="">Cedula extranjera</option>
+                </select>
+                <br><br>
+
+                <label>Número de identificación:</label>
+                <br>
+                <input type="number" name="identificacion">
+                <br><br>
+
+                <label>Correo electrónico:</label>
+                <br>
+                <input type="email" name="correo" required>
+                <br><br>
+
+                <label>Número de teléfono:</label>
+                <br>
+                <input type="tel" name="telefono"><br>
+                <br>
+
+                <label>Dirección:</label>
+                <br>
+                <input type="text" name="direccion">
+                <br><br>
+
+                <label>Fecha de nacimiento:</label>
+                <br>
+                <input type="date" name="fecha" required>
+                <br><br>
+
+                <label>Edad:</label>
+                <br>
+                <input type="number" name="edad">
+                <br><br>
+
+                <h3>Género</h3>
+                <input type="radio" name="genero" value="masculino"> Masculino<br>
+                <input type="radio" name="genero" value="femenino"> Femenino<br>
+                <input type="radio" name="genero" value="otro"> Otro<br><br>
+
+                <h3>Áreas de interés ambiental</h3>
+                <input type="checkbox" name="reciclaje"> Reciclaje<br>
+                <input type="checkbox" name="energias"> Energías Renovables<br>
+                <input type="checkbox" name="conservacion"> Conservación de la Naturaleza<br>
+                <input type="checkbox" name="cambio_climatico"> Cambio Climático<br><br>
+
+                <label>Ocupación:</label><br>
+                <select name="ocupacion">
+                    <option>Estudiante</option>
+                    <option>Empleado</option>
+                    <option>Independiente</option>
+                    <option>Otro</option>
+                </select><br><br>
+
+                <h3>Comentarios</h3>
+                <textarea name="comentarios" rows="5" cols="40" placeholder="Escribe aquí tus comentarios..."></textarea><br><br>
+
+                <input type="submit" value="Registrarse"><br>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Blog educativo sobre el cuidado del medio ambiente</p>
+    </footer>
+
+</body>
+</html>
