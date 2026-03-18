@@ -47,13 +47,17 @@ img{
     display: block;
     box-shadow: 5px 5px 5px black;
     width: 300px;
+    justify-content: center;
+
+    
 }
 .img01{
-    display: block;
+
     margin: 0% auto;
     width: 250px;
     height: auto;
     border-radius: 10px;
+    justify-content: center;
 }
 
 footer{
@@ -72,13 +76,12 @@ main{
     border-radius: 20px;
     border: 5 solid black;
     padding: 15px;
-        }
+}
 article{
     border: 1px palevioletred;
     padding-inline: 6px;
     padding: 6px;
-        }
-
+}
 nav{
     background: #4d7e86;
     text-align: center;
