@@ -42,11 +42,10 @@ section{
 img{
     margin: 10px;
     border-radius: 10px;
-    height: auto;
     max-width: 100%;
-    display: block;
+
     box-shadow: 5px 5px 5px black;
-    width: 300px;
+    width: 400px;
     justify-content: center;
 
     
@@ -55,7 +54,7 @@ img{
 
     margin: 0% auto;
     width: 250px;
-    height: auto;
+    
     border-radius: 10px;
     justify-content: center;
 }
