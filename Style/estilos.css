@@ -2,27 +2,30 @@ table{
     border: 1px solid black;
     border-collapse: collapse;
     margin: 0 auto;
-    padding: 5%;
     background-color: rgb(125, 162, 132);
+    font-family: Arial, Helvetica, sans-serif;
 }
+
 th, td{
     border:  1px solid black;
     padding: 8px;
     text-align: center;
 } 
+
 caption{
     color: rgb(5, 58, 78);
     font-size: 18px;
-    font-family: Arial, Helvetica, sans-serif;
+
 }
+
 body{
     font-family: Georgia, 'Times New Roman', Times, serif;
     background-color: #a3b5a5;
     margin: 0;
-    padding: 0%;
-    justify-content: center;
+    padding: 0;
     text-align: justify;
 }
+
 h1{
     text-align: center;
     color: #123614;
@@ -43,20 +46,26 @@ img{
     margin: 10px;
     border-radius: 10px;
     max-width: 100%;
-
     box-shadow: 5px 5px 5px black;
-    width: 400px;
-    justify-content: center;
-
-    
 }
+
 .img01{
 
     margin: 0% auto;
     width: 250px;
-    
+
     border-radius: 10px;
-    justify-content: center;
+    
+}
+main{
+    border-radius: 20px;
+    border: 5px solid black;
+    padding: 15px;
+}
+article{
+    border: 1px solid palevioletred;
+    padding-inline: 6px;
+    
 }
 
 footer{
@@ -67,19 +76,9 @@ footer{
 }
 header{
     border: 1px solid black;
-    max-width: 100%;
     padding: 12px;
     text-align: center;
-}
-main{
-    border-radius: 20px;
-    border: 5 solid black;
-    padding: 15px;
-}
-article{
-    border: 1px palevioletred;
-    padding-inline: 6px;
-    padding: 6px;
+
 }
 nav{
     background: #4d7e86;
