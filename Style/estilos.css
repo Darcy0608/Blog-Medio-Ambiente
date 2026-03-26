@@ -28,7 +28,7 @@ body{
 
 h1{
     text-align: center;
-    color: #123614;
+    color: #1b0202;
 }
 
 section{
@@ -98,4 +98,28 @@ nav ul{
     gap: 20px;
     padding: 0%;
     justify-content: center;
+}
+a:visited{
+    color: rgb(19, 51, 77);
+}
+a:hover{
+    color: rgb(142, 151, 238);
+}
+a:active{
+    color: rgb(126, 10, 10);
+}
+.texto01{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: 300;
+    text-align:center;
+}
+.titulo{
+    font-size: 40px; /* Tamaño de letra */
+    font-family: "Irish Grover", system-ui;
+    font-weight: 400;
+    text-align: center;
+    text-decoration:underline;
+    text-shadow: 1px 1px 2px rgb(18, 85, 148), /* Sombreado difuminado */
+    0 0 10px rgb(175, 92, 175),
+    0 0 20px rgb(27, 122, 231); 
 }
